@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work — Abhijith R</title>
+<meta name="description" content="Projects by Abhijith R — Icarus, a deployed Malayalam magazine digitisation platform; Ursula, an AI video translation pipeline; and a study of large language models translating Visual Basic to C#.">
+<meta name="author" content="Abhijith R">
+<meta name="theme-color" content="#f4f2ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0c" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Work — Abhijith R">
+<meta property="og:description" content="Icarus, a deployed magazine digitisation platform. Ursula, an AI video translation pipeline. A study of LLMs translating Visual Basic to C#.">
+<meta property="og:url" content="https://appoox.github.io/projects.html">
+<meta property="og:image" content="https://appoox.github.io/Image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://appoox.github.io/projects.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%232b4bff'/><text x='32' y='45' font-family='Helvetica,Arial,sans-serif' font-size='32' font-weight='700' fill='white' text-anchor='middle'>AR</text></svg>">
+<script>
+(function(){var s=null;try{s=localStorage.getItem('theme');}catch(e){}
+var d=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+document.documentElement.setAttribute('data-theme',s||(d?'dark':'light'));})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+    <div class="header-inner">
+        <a class="brand" href="index.html">Abhijith R</a>
+        <nav class="nav" id="nav" aria-label="Primary">
+            <ul class="nav-list">
+                <li><a href="projects.html" aria-current="page"><span class="nav-num">01</span>Work</a></li>
+                <li><a href="about.html"><span class="nav-num">02</span>About</a></li>
+                <li><a href="contact.html"><span class="nav-num">03</span>Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme"><span id="themeIcon" aria-hidden="true">☀</span></button>
+            <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero wrap">
+        <h1 class="display">Work</h1>
+        <div class="hero-grid">
+            <div>
+                <p class="role">Three projects</p>
+                <p class="lead">A live magazine platform, an AI translation pipeline, and a research study — each built end to end.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrap">
+        <div class="projects">
+
+            <article class="project">
+                <div class="project-index">
+                    01
+                    <span class="project-kind">Personal project</span>
+                    <span class="live-badge">Live</span>
+                </div>
+                <div>
+                    <h3>Icarus — digitising a print magazine</h3>
+                    <p class="project-summary">A website that digitises a Malayalam print magazine, taking decades of archival PDFs and making them readable, searchable and subscribable. The hardest part is the language: Malayalam OCR is poorly served by general-purpose engines, so the pipeline leans on ICFOSS's Druthy. Deployed and running in production.</p>
+
+                    <div class="project-detail">
+                        <span class="mono">What it does</span>
+                        <ul class="marks">
+                            <li><strong>Malayalam OCR of archival PDFs</strong> using Druthy by ICFOSS, which combines Surya OCR and Tesseract OCR with YOLO</li>
+                            <li><strong>Chunking and embedding</strong> through LangChain, with vector similarity search implemented in pgvector</li>
+                            <li><strong>Detailed user authentication</strong> by mobile number or email</li>
+                            <li><strong>Subscription management</strong> per user</li>
+                            <li>A proper <strong>tree structure</strong> for pages</li>
+                            <li>Backed by a <strong>PostgreSQL</strong> database</li>
+                        </ul>
+                    </div>
+
+                    <div class="tags">
+                        <span class="tag tag-strong">Django</span>
+                        <span class="tag tag-strong">Wagtail CMS</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">pgvector</span>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">Surya OCR</span>
+                        <span class="tag">Tesseract</span>
+                        <span class="tag">YOLO</span>
+                    </div>
+
+                    <div class="project-foot">
+                        <a class="repo-link repo-link--live" href="https://sasthragathy.org" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            sasthragathy.org
+                        </a>
+                        <a class="repo-link" href="https://github.com/Appoox/Icarus" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            Source
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-index">
+                    02
+                    <span class="project-kind">Internship — Techgentsia</span>
+                </div>
+                <div>
+                    <h3>Ursula — AI video translation pipeline</h3>
+                    <p class="project-summary">A Python program that translates and lip-syncs a video into another language. Built from scratch as a chain of swappable stages, so any single component — the translator, the voice, the transcriber — can be replaced without touching the rest.</p>
+
+                    <div class="project-detail">
+                        <span class="mono">The pipeline</span>
+                        <ul class="marks">
+                            <li>Separates the audio and video tracks with <strong>ffmpeg</strong></li>
+                            <li>Converts audio into properly timestamped text using <strong>Whisper</strong> and custom code</li>
+                            <li>Translates the text into the target language through <strong>swappable translators</strong></li>
+                            <li>Converts the translated text back to speech with <strong>gTTS</strong></li>
+                            <li>Lip-syncs the original video to the new audio using <strong>wav2lip</strong></li>
+                            <li>Recombines both tracks and serves the finished video</li>
+                        </ul>
+                    </div>
+
+                    <div class="tags">
+                        <span class="tag tag-strong">Python</span>
+                        <span class="tag">ffmpeg</span>
+                        <span class="tag">Whisper</span>
+                        <span class="tag">gTTS</span>
+                        <span class="tag">wav2lip</span>
+                    </div>
+
+                    <div class="project-foot">
+                        <a class="repo-link" href="https://github.com/Appoox/Ursula" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            github.com/Appoox/Ursula
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-index">
+                    03
+                    <span class="project-kind">Final year project</span>
+                </div>
+                <div>
+                    <h3>Comparing large language models for Visual Basic to C# translation</h3>
+                    <p class="project-summary">A research study evaluating how well current large language models automate code translation, using RailPlan's Visual Basic codebase as the subject. The output was both an assessment and a working pipeline built on whichever approaches proved most effective.</p>
+
+                    <div class="project-detail">
+                        <span class="mono">The four objectives</span>
+                        <ul class="marks">
+                            <li>Evaluate the efficacy of the chosen LLMs in translating RailPlan's Visual Basic codebase to C#, comparing translation methodologies, accuracy and output quality</li>
+                            <li>Identify specific strengths and limitations of different AI systems when handling Visual Basic to C# translations</li>
+                            <li>Create a proof-of-concept translation pipeline leveraging the most effective AI approaches identified during evaluation, to automate portions of the RailPlan modernisation process</li>
+                            <li>Identify patterns or code structures in RailPlan's Visual Basic codebase that present particular challenges for AI translation</li>
+                        </ul>
+                    </div>
+
+                    <div class="tags">
+                        <span class="tag">Gemini</span>
+                        <span class="tag">ChatGPT</span>
+                        <span class="tag">Claude</span>
+                        <span class="tag">Deepseek</span>
+                        <span class="tag">Visual Basic</span>
+                        <span class="tag tag-strong">C#</span>
+                    </div>
+
+                    <div class="project-foot">
+                        <span class="no-repo">Academic work — no public repository</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <section class="cta">
+            <h2>More on GitHub</h2>
+            <p>Smaller experiments live there too — YOLO work, Android practice, and the source of this site.</p>
+            <div class="btn-row">
+                <a class="btn btn-accent" href="https://github.com/Appoox" target="_blank" rel="noopener">github.com/Appoox</a>
+                <a class="btn" href="about.html">Background &amp; skills</a>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>© <span id="year">2026</span> Abhijith R</p>
+        <nav class="footer-links" aria-label="Footer">
+            <a href="https://github.com/Appoox" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/abhijith-r-840314202/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:gadha1998@gmail.com">Email</a>
+            <a href="CV.pdf" download>CV</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
